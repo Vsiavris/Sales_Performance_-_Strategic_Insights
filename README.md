@@ -166,8 +166,8 @@ JOIN `adwentureworks_db.salesreason` salesreason
 ### Presentations
 | Audience | Link |
 |---|---|
-| 📊 Executive Leadership | [Google Slides](https://docs.google.com/presentation/d/1WdhWW8W0qHY63IseuD-DJtj1eT_KTElNbVP5KokDfGs/edit?usp=sharing) |
-| 📊 Sales Department | [Google Slides](https://docs.google.com/presentation/d/1YkAhZKFuvINkAXrwc7BNEom8Y_Vtrzlxw0uFR7sJKrc/edit?usp=sharing) |
+| 📊 Executive Leadership | [PDF Slides](Adventure%20Works%20%20for%20Sales%20department.pdf) |
+| 📊 Sales Department | [PDF Slides](Adventure%20Works%20for%20Executive%20Leadership%20.pdf) |
 
 ### Tableau Dashboards
 | Audience | Link |
